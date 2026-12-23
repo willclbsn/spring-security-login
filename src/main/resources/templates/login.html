@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="https://www.thymeleaf.org" lang="en">
+<head>
+    <title>Sign in | Spring Security Login</title>
+</head>
+<body>
+<h1>Sign in</h1>
+<p th:if="${param.error}">Invalid username or password.</p>
+<form th:action="@{/login}" method="post">
+    <p><label>Username <input type="text" name="username" required></label></p>
+    <p><label>Password <input type="password" name="password" required></label></p>
+    <p><button type="submit">Sign in</button></p>
+</form>
+<p>Just visiting? Use <strong>guest</strong> as both username and password.</p>
+</body>
+</html>
